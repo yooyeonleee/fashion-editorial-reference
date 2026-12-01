@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>장덕화 Jang Dukhwa</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://www.elle.co.kr/resources/online/thumbnail/hf/2026/10/30/f29f4f5e-3ddc-4992-99ca-3ac542f3a904.jpg" alt="김혜자와 강아지들의 화보 나들이 &quot;이들은 내 가족이고 큰 기쁨이에요&quot;" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">1 / 5 · 2026.10 발행 · 출처 <a href="https://prd.elle.co.kr/article/1912316" target="_blank" rel="noopener noreferrer">Elle Korea</a></p><h2>김혜자와 강아지들의 화보 나들이 &quot;이들은 내 가족이고 큰 기쁨이에요&quot;</h2><p>작가 포인트 · 강아지를 안은 컷. 흰 배경에 강아지를 안은 밝은 표정을 잡았습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.gqkorea.co.kr/wp_data/gq/2026/10/style_6acf2efc5be98-1080x1080.jpg" alt="BEYOND THE KNOWN" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">2 / 5 · 2026.10 발행 · 출처 <a href="https://gqkorea.co.kr/2026/10/14/beyond-the-known/" target="_blank" rel="noopener noreferrer">GQ Korea</a></p><h2>BEYOND THE KNOWN</h2><p>작가 포인트 · 패딩 클로즈업. 푸른 배경에 패딩을 입은 얼굴을 대각선으로 담았습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.vogue.co.kr/wp_data/vogue/2026/09/style_6ab37c48b2205-1920x1080.jpeg?x=1080&amp;y=928&amp;ver=1.1.62" alt="No Fixed Point" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">3 / 5 · 2026.09 발행 · 출처 <a href="https://www.vogue.co.kr/2026/09/28/no-fixed-point/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>No Fixed Point</h2><p>작가 포인트 · 무대 위 빨간 재킷. LED 무대 앞 앉은 포즈로 배경 밀도를 높였습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.elle.co.kr/resources/online/thumbnail/hf/2026/09/28/942c5630-d51c-4171-993a-b14fd4d7b6f1.jpg" alt="Elle Korea 화보" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">4 / 5 · 2026.09 발행 · 출처 <a href="https://www.elle.co.kr/style/1910512" target="_blank" rel="noopener noreferrer">Elle Korea</a></p><h2>Elle Korea 화보</h2><p>작가 포인트 · 검은 배경 손 포즈. 검은 배경에 반지 낀 손으로 얼굴 곡선을 만들었습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.elle.co.kr/resources/online/thumbnail/hf/2026/09/22/f8be91f1-8dad-4331-8a98-68356c40b612.jpg" alt="얼굴도 얼굴인 서강준" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">5 / 5 · 2026.09 발행 · 출처 <a href="https://www.elle.co.kr/article/1910258" target="_blank" rel="noopener noreferrer">Elle Korea</a></p><h2>얼굴도 얼굴인 서강준</h2><p>작가 포인트 · 돌벽 흑백. 거친 돌벽을 배경에 두고 검은 터틀넥을 흑백으로 정리했습니다.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

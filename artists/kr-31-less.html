@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LESS 레스 LESS</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://www.allurekorea.com/wp_data/allure/2026/11/style_6b03e2c17955e-1920x1080.jpg?x=1080&amp;y=608" alt="영화 &lt;최종면접&gt; 강유석" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">1 / 5 · 2026.11 발행 · 출처 <a href="https://www.allurekorea.com/2026/11/25/%EC%98%81%ED%99%94-%EC%B5%9C%EC%A2%85%EB%A9%B4%EC%A0%91-%EA%B0%95%EC%9C%A0%EC%84%9D/" target="_blank" rel="noopener noreferrer">Allure Korea</a></p><h2>영화 &lt;최종면접&gt; 강유석</h2><p>작가 포인트 · 붉은 벽 앞 손 포즈. 붉은 벽과 푸른 조명 사이에 손을 입가에 올렸습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.vogue.co.kr/wp_data/vogue/2026/10/style_6ae007bce5beb-scaled-1920x1080.jpg?x=2040&amp;y=3165&amp;ver=1.1.73" alt="지금 우리가 시계를 입는 법" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">2 / 5 · 2026.11 발행 · 출처 <a href="https://www.vogue.co.kr/2026/11/13/%EC%A7%80%EA%B8%88-%EC%9A%B0%EB%A6%AC%EA%B0%80-%EC%8B%9C%EA%B3%84%EB%A5%BC-%EC%9E%85%EB%8A%94-%EB%B2%95/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>지금 우리가 시계를 입는 법</h2><p>작가 포인트 · 팔목 시계. 얼굴 없이 팔목과 시계만 남긴 크롭입니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.gqkorea.co.kr/wp_data/gq/2026/08/style_6a86a92b2579c-scaled-1920x1080.jpg?x=1908&amp;y=3069" alt="깊어가는 밤, 환하게 물든 너의 얼굴" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">3 / 5 · 2026.08 발행 · 출처 <a href="https://www.gqkorea.co.kr/2026/08/21/%EA%B9%8A%EC%96%B4%EA%B0%80%EB%8A%94-%EB%B0%A4-%ED%99%98%ED%95%98%EA%B2%8C-%EB%AC%BC%EB%93%A0-%EB%84%88%EC%9D%98-%EC%96%BC%EA%B5%B4/" target="_blank" rel="noopener noreferrer">GQ Korea</a></p><h2>깊어가는 밤, 환하게 물든 너의 얼굴</h2><p>작가 포인트 · 엎드린 시선. 팔에 턱을 괴고 눈을 위로 올린 가까운 앵글입니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.gqkorea.co.kr/wp_data/gq/2026/04/style_69e8380b7622e-1920x1080.jpg?x=1851&amp;y=1860" alt="아스라이 사라진 지난날의 환희" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">4 / 5 · 2026.04 발행 · 출처 <a href="https://www.gqkorea.co.kr/2026/04/23/%EC%95%84%EC%8A%A4%EB%9D%BC%EC%9D%B4-%EC%82%AC%EB%9D%BC%EC%A7%84-%EC%A7%80%EB%82%9C%EB%82%A0%EC%9D%98-%ED%99%98%ED%9D%AC/" target="_blank" rel="noopener noreferrer">GQ Korea</a></p><h2>아스라이 사라진 지난날의 환희</h2><p>작가 포인트 · 파란 꽃 앞 노랑 머리. 푸른 꽃 그림자와 노란 머리로 색을 맞췄습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.vogue.co.kr/wp_data/vogue/2026/02/style_699e5747e8e79-1920x1080.jpg?x=3009&amp;y=3768&amp;ver=1.1.62" alt="온화한 햇살과 다정한 공기, 우리의 느린 일요일" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">5 / 5 · 2026.03 발행 · 출처 <a href="https://www.vogue.co.kr/2026/03/01/%EC%98%A8%ED%99%94%ED%95%9C-%ED%96%87%EC%82%B4%EA%B3%BC-%EB%8B%A4%EC%A0%95%ED%95%9C-%EA%B3%B5%EA%B8%B0-%EC%9A%B0%EB%A6%AC%EC%9D%98-%EB%8A%90%EB%A6%B0-%EC%9D%BC%EC%9A%94%EC%9D%BC/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>온화한 햇살과 다정한 공기, 우리의 느린 일요일</h2><p>작가 포인트 · 객실 안 2인. 장식 소품이 많은 방에 두 사람을 세워 밀도를 높였습니다.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

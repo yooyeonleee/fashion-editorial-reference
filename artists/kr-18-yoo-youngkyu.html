@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>유영규 Yoo Youngkyu</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://www.wkorea.com/wp_data/w/2017/10/style_59e46392094eb.jpg?ver=1.1.98" alt="New British Kids on the Block" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">1 / 4 · 2017.10 발행 · 출처 <a href="https://www.wkorea.com/2017/10/16/new-british-kids-on-the-block/" target="_blank" rel="noopener noreferrer">W Korea</a></p><h2>New British Kids on the Block</h2><p>작가 포인트 · 흰 배경 체크 스커트. 흰 배경에 체크 스커트와 가방을 전신으로 세웠습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.vogue.co.kr/wp_data/vogue/2018/09/style_59afed60d2233.jpg?ver=1.1.57" alt="Master’s Couture Colors" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">2 / 4 · 2017.09 발행 · 출처 <a href="https://www.vogue.co.kr/2017/09/08/masters-couture-colors/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>Master’s Couture Colors</h2><p>작가 포인트 · 회색 배경 물방울 블라우스. 짙은 회색 배경에 분홍 물방울 셔츠를 대비시켰습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.wkorea.com/wp_data/w/2017/07/style_596579934879d.jpg?ver=1.1.98" alt="A DECADE TO REMEMBER" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">3 / 4 · 2017.07 발행 · 출처 <a href="https://www.wkorea.com/2017/07/20/a-decade-to-remember/" target="_blank" rel="noopener noreferrer">W Korea</a></p><h2>A DECADE TO REMEMBER</h2><p>작가 포인트 · 소파 위 소녀시대. 꽃무늬 벽과 소파 위에 9명을 빽빽하게 배치했습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://www.wkorea.com/wp_data/w/2014/10/style_561ddc06713ae.jpg?ver=1.1.98" alt="WHY NOT?" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">4 / 4 · 2014.10 발행 · 출처 <a href="https://www.wkorea.com/2014/10/01/why-not/" target="_blank" rel="noopener noreferrer">W Korea</a></p><h2>WHY NOT?</h2><p>작가 포인트 · 회색 배경 네이비 코트. 밝은 회색 배경에 네이비 코트를 겹쳐 입은 전신입니다.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>
