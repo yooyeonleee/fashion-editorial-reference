@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cass Bird</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/11/2938919/2938919-800w.jpg" alt="V Magazine #163 Winter 2026 Covers"><figcaption class="cap"><p class="meta">1 / 5 · 2026.11 발행 · 출처 <a href="http://vmagazine.com" target="_blank" rel="noopener noreferrer">V Magazine</a> · <a href="https://models.com/work/v-magazine-v-magazine-163-winter-2026-covers" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>V Magazine #163 Winter 2026 Covers</h2><p>작가 포인트 · 친구가 찍은 듯한 편안한 표정을 끌어낸 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/11/2937027/2937027-800w.jpg" alt="Grazia USA F/W 2026 Cover"><figcaption class="cap"><p class="meta">2 / 5 · 2026.10 발행 · 출처 <a href="https://graziamagazine.com/us/" target="_blank" rel="noopener noreferrer">Grazia USA</a> · <a href="https://models.com/work/grazia-usa-grazia-usa-fw-2026-cover" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Grazia USA F/W 2026 Cover</h2><p>작가 포인트 · 자연광과 캔디드한 순간을 섞은 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2873142/2873142-800w.jpg" alt="mytheresa Fall/Winter 2026 Campaign"><figcaption class="cap"><p class="meta">3 / 5 · 2026.09 발행 · 출처 <a href="https://www.mytheresa.com" target="_blank" rel="noopener noreferrer">mytheresa</a> · <a href="https://models.com/work/mytheresa-fall-winter-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>mytheresa Fall/Winter 2026 Campaign</h2><p>작가 포인트 · 웃음의 타이밍을 잡은 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/8/2863745/2863745-800w.jpg" alt="Pandora Talisman 2026 Campaign"><figcaption class="cap"><p class="meta">4 / 5 · 2026.08 발행 · 출처 <a href="https://us.pandora.net/" target="_blank" rel="noopener noreferrer">Pandora</a> · <a href="https://models.com/work/pandora-pandora-talisman-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Pandora Talisman 2026 Campaign</h2><p>작가 포인트 · 뷰티 클로즈업의 저채도 보정.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/5/2795728/2795728-800w.jpg" alt="Louis Vuitton Resort 2026 Campaign"><figcaption class="cap"><p class="meta">5 / 5 · 2026.05 발행 · 출처 <a href="https://us.louisvuitton.com/eng-us/women/lv-resort-collection/_/N-t11gwt3x" target="_blank" rel="noopener noreferrer">Louis Vuitton</a> · <a href="https://models.com/work/louis-vuitton-louis-vuitton-resort-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Louis Vuitton Resort 2026 Campaign</h2><p>작가 포인트 · 장면 자체가 보이는 현장감 있는 구성.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>
