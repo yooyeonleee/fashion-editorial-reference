@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renell Medrano</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2895368/2895368-800w.jpg" alt="ICE Magazine Issue 3 September 2026 Covers"><figcaption class="cap"><p class="meta">1 / 5 · 2026.09 발행 · 출처 <a href="https://icestudios.shop/" target="_blank" rel="noopener noreferrer">ICE STUDIOS (Magazine Cover)</a> · <a href="https://models.com/work/ice-studios-ice-magazine-issue-3-september-2026-covers" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>ICE Magazine Issue 3 September 2026 Covers</h2><p>작가 포인트 · 인물이 풍선 구조물에 기댄 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/7/2846034/2846034-800w.jpg" alt="Miu Miu F/W 2026 Campaign"><figcaption class="cap"><p class="meta">2 / 5 · 2026.07 발행 · 출처 <a href="http://www.miumiu.com/" target="_blank" rel="noopener noreferrer">Miu Miu (Advertising)</a> · <a href="https://models.com/work/miu-miu-miu-miu-fw-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Miu Miu F/W 2026 Campaign</h2><p>작가 포인트 · 밤 주차장에 인물을 세운 캠페인 영상 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/5/2801179/2801179-800w.jpg" alt="Gracie Abrams - Hit the Wall"><figcaption class="cap"><p class="meta">3 / 5 · 2026.05 발행 · 출처 출처 확인 중 · <a href="https://models.com/work/music-video-gracie-abrams---hit-the-wall" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Gracie Abrams - Hit the Wall</h2><p>작가 포인트 · 거의 어두운 방과 한 줄 조명만 보이는 영상 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/3/2752618/2752618-800w.jpg" alt="YSL Beauty Lovestore"><figcaption class="cap"><p class="meta">4 / 5 · 2026.03 발행 · 출처 <a href="http://yslexperience.com/" target="_blank" rel="noopener noreferrer">YSL Beauty (Advertising)</a> · <a href="https://models.com/work/ysl-beauty-ysl-beauty-lovestore" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>YSL Beauty Lovestore</h2><p>작가 포인트 · 립 제품을 입술에 대는 클로즈업.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/2/2738386/2738386-800w.jpg" alt="Kendall"><figcaption class="cap"><p class="meta">5 / 5 · 2026.03 발행 · 출처 <a href="http://www.vogue.fr" target="_blank" rel="noopener noreferrer">Vogue France (Editorial)</a> · <a href="https://models.com/work/vogue-france-kendall" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Kendall</h2><p>작가 포인트 · 검은 옷을 입고 바닥에 누운 상반신 컷.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

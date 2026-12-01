@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mert &amp; Marcus</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/10/2925337/2925337-800w.jpg" alt="Swarovski Holiday 2026 Campaign"><figcaption class="cap"><p class="meta">1 / 5 · 2026.10 발행 · 출처 <a href="http://www.swarovski.com/" target="_blank" rel="noopener noreferrer">Swarovski (Advertising)</a> · <a href="https://models.com/work/swarovski-swarovski-holiday-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Swarovski Holiday 2026 Campaign</h2><p>작가 포인트 · 턱시도와 퍼를 입은 두 인물이 서로 기대 앉은 홀리데이 캠페인.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/10/2916537/2916537-800w.jpg" alt="Gucci Beauty &amp; The Bag 2026 Campaign"><figcaption class="cap"><p class="meta">2 / 5 · 2026.10 발행 · 출처 <a href="http://www.gucci.com/" target="_blank" rel="noopener noreferrer">Gucci (Advertising)</a> · <a href="https://models.com/work/gucci-gucci-beauty--the-bag--2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Gucci Beauty &amp; The Bag 2026 Campaign</h2><p>작가 포인트 · 흰 코트와 흰 가방을 흰 배경에 세운 광고.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2896575/2896575-800w.jpg" alt="Victoria Beckham Eyewear Autumn/Winter 2026"><figcaption class="cap"><p class="meta">3 / 5 · 2026.09 발행 · 출처 <a href="http://www.victoriabeckham.com/" target="_blank" rel="noopener noreferrer">Victoria Beckham (Advertising)</a> · <a href="https://models.com/work/victoria-beckham-victoria-beckham-eyewear-autumnwinter-2026" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Victoria Beckham Eyewear Autumn/Winter 2026</h2><p>작가 포인트 · 짙은 푸른 드레스 인물을 어두운 녹색 방에 앉힌 아이웨어 광고.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/8/2857777/2857777-800w.jpg" alt="ALO Fall 2026 Campaign w/ Kylie Jenner"><figcaption class="cap"><p class="meta">4 / 5 · 2026.08 발행 · 출처 <a href="https://www.aloyoga.com/" target="_blank" rel="noopener noreferrer">Alo (Advertising)</a> · <a href="https://models.com/work/alo-kylie-jenner-x-alo--fall-26" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>ALO Fall 2026 Campaign w/ Kylie Jenner</h2><p>작가 포인트 · 젖은 듯한 피부 광택의 요가웨어 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/4/2785723/2785723-800w.jpg" alt="Gap x Victoria Beckham 2026"><figcaption class="cap"><p class="meta">5 / 5 · 2026.04 발행 · 출처 <a href="http://www.gap.com" target="_blank" rel="noopener noreferrer">Gap (Advertising)</a> · <a href="https://models.com/work/gap-gap-x-victoria-beckham-2026" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Gap x Victoria Beckham 2026</h2><p>작가 포인트 · 데님 세트업을 흰 배경 정면으로 세운 광고.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

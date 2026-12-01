@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mario Sorrenti</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/10/2910992/2910992-800w.jpg" alt="Tate 01 By Tate McRae"><figcaption class="cap"><p class="meta">1 / 5 · 2026.10 발행 · 출처 출처 확인 중 · <a href="https://models.com/work/fragrance-tate-01-by-tate-mcrae" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Tate 01 By Tate McRae</h2><p>작가 포인트 · 헝클어진 머리와 정면 시선만 남긴 흑백 가로 클로즈업.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2885478/2885478-800w.jpg" alt="GQ Magazine U.S. October 2026 Cover"><figcaption class="cap"><p class="meta">2 / 5 · 2026.09 발행 · 출처 <a href="http://www.gq.com" target="_blank" rel="noopener noreferrer">GQ Magazine U.S. (Magazine Cover)</a> · <a href="https://models.com/work/gq-magazine-us-gq-magazine-us-october-2026-cover" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>GQ Magazine U.S. October 2026 Cover</h2><p>작가 포인트 · 흰 배경에 손을 머리 뒤로 올린 반신 흑백 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2889876/2889876-800w.jpg" alt="prototype_ Issue 0 2026"><figcaption class="cap"><p class="meta">3 / 5 · 2026.09 발행 · 출처 <a href="http://prototype.world" target="_blank" rel="noopener noreferrer">prototype_ (Magazine Cover)</a> · <a href="https://models.com/work/prototype-prototype-issue-0-2026" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>prototype_ Issue 0 2026</h2><p>작가 포인트 · 회색 퀼팅 백을 흰 바탕 위에 가까이 담은 제품 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2866562/2866562-800w.jpg" alt="ICON America Fall 2026 Covers"><figcaption class="cap"><p class="meta">4 / 5 · 2026.09 발행 · 출처 <a href="https://www.instagram.com/icon.america" target="_blank" rel="noopener noreferrer">ICON America (Magazine Cover)</a> · <a href="https://models.com/work/icon-america-icon-america-fall-2026-cover" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>ICON America Fall 2026 Covers</h2><p>작가 포인트 · 검은 정장과 터틀넥 인물을 밝은 배경 앞에 세운 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/8/2859914/2859914-800w.jpg" alt="Max Mara Le Parfum Fragrance 2026 Campaign"><figcaption class="cap"><p class="meta">5 / 5 · 2026.09 발행 · 출처 <a href="https://us.maxmara.com/" target="_blank" rel="noopener noreferrer">Max Mara (Advertising)</a> · <a href="https://models.com/work/max-mara-max-mara-le-parfum-fragrance-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Max Mara Le Parfum Fragrance 2026 Campaign</h2><p>작가 포인트 · 베이지 톤 인물과 병을 한 색조로 맞춘 향수 광고.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

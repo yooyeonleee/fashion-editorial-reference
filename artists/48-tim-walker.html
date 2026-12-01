@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tim Walker</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/11/2937815/2937815-800w.jpg" alt="Tim Walker&#x27;s Fairyland: Love and Legends"><figcaption class="cap"><p class="meta">1 / 5 · 2026.10 발행 · 출처 <a href="https://www.npg.org.uk/whatson/exhibitions/2026/tim-walkers-fairyland-love-and-legends" target="_blank" rel="noopener noreferrer">Portrait (Other)</a> · <a href="https://models.com/work/various-editorials-tim-walkers-fairyland-love-and-legends-jeffrey-hintonjanet-platt-as-barbara-cartland" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Tim Walker&#x27;s Fairyland: Love and Legends</h2><p>작가 포인트 · 붉은 커튼 앞에서 두 인물이 서로를 감싼 포트레이트.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/11/2932353/2932353-800w.jpg" alt="Rooted In Craft"><figcaption class="cap"><p class="meta">2 / 5 · 2026.05 발행 · 출처 <a href="https://www.mulberry.com/gb/rooted-in-craft" target="_blank" rel="noopener noreferrer">Mulberry (Advertising)</a> · <a href="https://models.com/work/mulberry-rooted-in-craft" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Rooted In Craft</h2><p>작가 포인트 · 앞치마를 두른 남성을 담은 브랜드 인물 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/5/2797636/2797636-800w.jpg" alt="Rihanna by Tim Walker"><figcaption class="cap"><p class="meta">3 / 5 · 2026.05 발행 · 출처 <a href="http://www.wmagazine.com" target="_blank" rel="noopener noreferrer">W Magazine (Editorial)</a> · <a href="https://models.com/work/w-magazine-rihanna-by-tim-walker" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Rihanna by Tim Walker</h2><p>작가 포인트 · 커다란 깃털 모자와 푸른 셔츠를 흰 배경에 세운 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/3/2768764/2768764-800w.jpg" alt="Alexander McQueen Manta 2026 Campaign"><figcaption class="cap"><p class="meta">4 / 5 · 2026.04 발행 · 출처 <a href="http://www.alexandermcqueen.com/" target="_blank" rel="noopener noreferrer">Alexander McQueen (Advertising)</a> · <a href="https://models.com/work/alexander-mcqueen-alexander-mcqueen-manta-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Alexander McQueen Manta 2026 Campaign</h2><p>작가 포인트 · 물속처럼 머리카락이 떠오른 캠페인 영상 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/3/2741250/2741250-800w.jpg" alt="Burberry 170th Anniversary Trench 2026 Campaign"><figcaption class="cap"><p class="meta">5 / 5 · 2026.03 발행 · 출처 <a href="http://www.burberry.com/" target="_blank" rel="noopener noreferrer">Burberry (Advertising)</a> · <a href="https://models.com/work/burberry-burberry-170th-anniversary-2025-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Burberry 170th Anniversary Trench 2026 Campaign</h2><p>작가 포인트 · 흰 배경에서 트렌치를 입은 흑백 영상 컷.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mario Testino</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2024/8/2312370/2312370-800w.jpg" alt="Numéro Switzerland Issue 1 September 2024 Digital Covers"><figcaption class="cap"><p class="meta">1 / 5 · 2024.08 발행 · 출처 <a href="https://numeromagazine.ch/" target="_blank" rel="noopener noreferrer">Numéro Switzerland</a> · <a href="https://models.com/work/numro-switzerland-numro-switzerland-september-2024-covers" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Numéro Switzerland Issue 1 September 2024 Digital Covers</h2><p>작가 포인트 · 줄넘기를 든 인물을 발끝까지 전신으로 담은 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2024/5/2249426/2249426-800w.jpg" alt="Mia Le Journal SIGNATURE ISSUE N°18 - COVERS"><figcaption class="cap"><p class="meta">2 / 5 · 2024.05 발행 · 출처 <a href="http://www.mia-lejournal.com/" target="_blank" rel="noopener noreferrer">Mia Le Journal (Magazine Cover)</a> · <a href="https://models.com/work/mia-le-journal-mia-le-journal-signature-issue-n18---cover" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Mia Le Journal SIGNATURE ISSUE N°18 - COVERS</h2><p>작가 포인트 · 표범 사진 한 장을 크게 두고 타이포만 얹은 표지.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2023/3/1911336/1911336-800w.jpg" alt="Forever Carla Bruni x Mario Testino"><figcaption class="cap"><p class="meta">3 / 5 · 2022.09 발행 · 출처 <a href="https://www.instagram.com/p/Cip2yEKLMOW/" target="_blank" rel="noopener noreferrer">Portrait (Other)</a> · <a href="https://models.com/work/portrait-forever-carla-bruni-x-mario-testino" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Forever Carla Bruni x Mario Testino</h2><p>작가 포인트 · 어두운 고풍 방 안에서 검은 재킷 인물을 세운 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2023/4/1929391/1929391-800w.jpg" alt="Mario Testino Black Towel Series 2022"><figcaption class="cap"><p class="meta">4 / 5 · 2022.08 발행 · 출처 <a href="https://www.instagram.com/p/CgZwBYDLgJ6/" target="_blank" rel="noopener noreferrer">Portrait (Other)</a> · <a href="https://models.com/work/portrait-mario-testino-black-towel-series-2022" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Mario Testino Black Towel Series 2022</h2><p>작가 포인트 · 수평선 앞에서 타월로 몸을 가린 인물과 풀에 기댄 두 번째 인물.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2024/3/2199965/2199965-800w.jpg" alt="Physical, Sports Collection"><figcaption class="cap"><p class="meta">5 / 5 · 2022.04 발행 · 출처 <a href="https://www.instagram.com/p/Ccvf4gDLxtn/" target="_blank" rel="noopener noreferrer">Special Projects (Other)</a> · <a href="https://models.com/work/portrait-physical-sports-collection" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Physical, Sports Collection</h2><p>작가 포인트 · 흑백으로 근육과 피부 질감을 살린 상반신 클로즈업.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>
