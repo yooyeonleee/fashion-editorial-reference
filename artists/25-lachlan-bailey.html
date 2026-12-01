@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lachlan Bailey</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2866452/2866452-800w.jpg" alt="Tommy Hilfiger Fall 2026 Campaign"><figcaption class="cap"><p class="meta">1 / 5 · 2026.09 발행 · 출처 <a href="http://www.tommy.com/ " target="_blank" rel="noopener noreferrer">Tommy Hilfiger</a> · <a href="https://models.com/work/tommy-hilfiger-tommy-hilfiger-fall-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Tommy Hilfiger Fall 2026 Campaign</h2><p>작가 포인트 · 뉴욕 호텔 앞에서 낙타색 코트 남성을 넓은 프레임에 담은 광고.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/8/2861578/2861578-800w.jpg" alt="Chanel Coco Mademoiselle Crush Absolu 2026"><figcaption class="cap"><p class="meta">2 / 5 · 2026.07 발행 · 출처 <a href="https://chanel.com/" target="_blank" rel="noopener noreferrer">Chanel Fragrances &amp; Beauty</a> · <a href="https://models.com/work/chanel-fragrances--beauty-chanel--coco-mademoiselle-crush-absolu-fragrance-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Chanel Coco Mademoiselle Crush Absolu 2026</h2><p>작가 포인트 · 향수병을 든 손과 진주 목걸이를 어두운 배경에 가까이 담은 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/7/2840497/2840497-800w.jpg" alt="Zimmermann High Summer 2026 Campaign"><figcaption class="cap"><p class="meta">3 / 5 · 2026.07 발행 · 출처 <a href="http://zimmermannwear.com" target="_blank" rel="noopener noreferrer">Zimmermann</a> · <a href="https://models.com/work/zimmermann-zimmermann-high-summer-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Zimmermann High Summer 2026 Campaign</h2><p>작가 포인트 · 따뜻한 서재 소파에 구리색 블라우스 인물을 눕힌 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/6/2814695/2814695-800w.jpg" alt="Milly Rising"><figcaption class="cap"><p class="meta">4 / 5 · 2026.06 발행 · 출처 <a href="http://www.vogue.com.au" target="_blank" rel="noopener noreferrer">Vogue Australia</a> · <a href="https://models.com/work/vogue-australia-milly-rising" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Milly Rising</h2><p>작가 포인트 · 팔을 머리 위로 올리고 나뭇잎 그림자를 얼굴에 올린 흑백 클로즈업.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/3/2759870/2759870-800w.jpg" alt="Marc O&#x27;Polo S/S 2026 Campaign"><figcaption class="cap"><p class="meta">5 / 5 · 2026.02 발행 · 출처 <a href="http://www.marc-o-polo.com/" target="_blank" rel="noopener noreferrer">Marc O&#x27;Polo</a> · <a href="https://models.com/work/marc-opolo-marc-opolo-ss-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Marc O&#x27;Polo S/S 2026 Campaign</h2><p>작가 포인트 · 바위 위에 회색 스웨트셔츠를 입고 앉은 인물을 밝은 사막 톤으로 담은 컷.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

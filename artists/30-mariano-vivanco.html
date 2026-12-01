@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mariano Vivanco</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2889551/2889551-800w.jpg" alt="The Journey of a Man: Chapter 2 F/W 26"><figcaption class="cap"><p class="meta">1 / 5 · 2026.09 발행 · 출처 <a href="https://www.hackett.com/intl/en/lp/brand-campaign" target="_blank" rel="noopener noreferrer">Hackett</a> · <a href="https://models.com/work/hackett-the-journey-of-a-man-chapter-2-fw-26" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>The Journey of a Man: Chapter 2 F/W 26</h2><p>작가 포인트 · 언덕 길 위에 남성 네 명이 오토바이와 함께 걷는 광고.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/5/2801696/2801696-800w.jpg" alt="Hackett S/S 2026 Campaign"><figcaption class="cap"><p class="meta">2 / 5 · 2026.04 발행 · 출처 <a href="http://www.hackett.com/" target="_blank" rel="noopener noreferrer">Hackett</a> · <a href="https://models.com/work/hackett-hackett--ss-2026-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Hackett S/S 2026 Campaign</h2><p>작가 포인트 · 선글라스 쓴 두 얼굴을 겹쳐 측면으로 담은 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/4/2780880/2780880-800w.jpg" alt="Love Want Magazine #42 March 2026 Covers"><figcaption class="cap"><p class="meta">3 / 5 · 2026.03 발행 · 출처 <a href="https://www.love-want.com/" target="_blank" rel="noopener noreferrer">Love Want Magazine</a> · <a href="https://models.com/work/love-want-magazine-love-want-magazine-march-2026-cover-1" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Love Want Magazine #42 March 2026 Covers</h2><p>작가 포인트 · 재킷 안 푸른 셔츠를 연 정면 인물을 흰 배경에 둔 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/3/2759504/2759504-800w.jpg" alt="Twin Magazine #33 F/W 2025 Covers"><figcaption class="cap"><p class="meta">4 / 5 · 2025.11 발행 · 출처 <a href="http://www.twinfactory.co.uk/" target="_blank" rel="noopener noreferrer">Twin Magazine</a> · <a href="https://models.com/work/twin-magazine-twin-magazine-33-fw-2025-covers" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Twin Magazine #33 F/W 2025 Covers</h2><p>작가 포인트 · 흰 홀터 의상 인물을 흑백으로 담은 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2025/11/2669601/2669601-800w.jpg" alt="HardCOPY Magazine #2 Fall/Winter 2025 Covers"><figcaption class="cap"><p class="meta">5 / 5 · 2025.11 발행 · 출처 <a href="https://www.hardcopymagazine.com/" target="_blank" rel="noopener noreferrer">HardCOPY Magazine</a> · <a href="https://models.com/work/hardcopy-magazine-hardcopy-magazine-2-fallwinter-2025-covers" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>HardCOPY Magazine #2 Fall/Winter 2025 Covers</h2><p>작가 포인트 · 하늘색 바탕에 코트와 부츠를 입고 앉은 인물 커버.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liu Song</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/11/2949671/2949671-800w.jpg" alt="Harper&#x27;s Bazaar China December 2026 Cover"><figcaption class="cap"><p class="meta">1 / 5 · 2026.12 발행 · 출처 <a href="http://www.bazaar.com.cn/" target="_blank" rel="noopener noreferrer">Harper&#x27;s Bazaar China</a> · <a href="https://models.com/work/harpers-bazaar-china-harpers-bazaar-china-december-2026-cover" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Harper&#x27;s Bazaar China December 2026 Cover</h2><p>작가 포인트 · 눈 덮인 배경에 흰 의상 남성을 비스듬히 앉힌 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/11/2949680/2949680-800w.jpg" alt="Elle China September 2026 Cover"><figcaption class="cap"><p class="meta">2 / 5 · 2026.09 발행 · 출처 <a href="https://www.ellechina.com/" target="_blank" rel="noopener noreferrer">Elle China</a> · <a href="https://models.com/work/elle-china-elle-china-september-2026-cover" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Elle China September 2026 Cover</h2><p>작가 포인트 · 도넛을 든 인물을 정면으로 세우고 큰 로고와 겹친 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/9/2887453/2887453-800w.jpg" alt="T Magazine China September 2026 Cover"><figcaption class="cap"><p class="meta">3 / 5 · 2026.09 발행 · 출처 <a href="https://weibo.com/5769294690/RilY9pFoG" target="_blank" rel="noopener noreferrer">T Magazine China</a> · <a href="https://models.com/work/t-magazine-china-t-magazine-china-september-2026-cover" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>T Magazine China September 2026 Cover</h2><p>작가 포인트 · 열두 명을 한 줄로 세우고 부츠 색으로 리듬을 만든 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/7/2844908/2844908-800w.jpg" alt="Harper&#x27;s Bazaar China August 2026 Covers"><figcaption class="cap"><p class="meta">4 / 5 · 2026.08 발행 · 출처 <a href="http://www.bazaar.com.cn/" target="_blank" rel="noopener noreferrer">Harper&#x27;s Bazaar China</a> · <a href="https://models.com/work/harpers-bazaar-china-harpers-bazaar-china-august-2026-covers" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Harper&#x27;s Bazaar China August 2026 Covers</h2><p>작가 포인트 · 재킷을 열어 입은 모델을 흰 배경에 세운 단순 커버.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/6/2811355/2811355-800w.jpg" alt="Vogue Hong Kong June 2026 Covers"><figcaption class="cap"><p class="meta">5 / 5 · 2026.06 발행 · 출처 <a href="http://voguehk.com/" target="_blank" rel="noopener noreferrer">Vogue Hong Kong</a> · <a href="https://models.com/work/vogue-hong-kong-vogue-hong-kong-june-2026-covers" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Vogue Hong Kong June 2026 Covers</h2><p>작가 포인트 · 청록 소파 위에 누운 인물과 빨강·금색 배경을 맞춘 커버.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>

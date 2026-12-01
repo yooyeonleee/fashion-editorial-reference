@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanna Moon</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://i.mdel.net/i/db/2026/8/2852665/2852665-800w.jpg" alt="UGG Social Campaign FW26"><figcaption class="cap"><p class="meta">1 / 5 · 2026.08 발행 · 출처 <a href="https://www.instagram.com/ugg/p/DbOMaArjy1B/" target="_blank" rel="noopener noreferrer">UGG</a> · <a href="https://models.com/work/ugg-ugg-social-campaign-fw26" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>UGG Social Campaign FW26</h2><p>작가 포인트 · 핑크 스포츠카 위에서 몸을 꺾은 스냅 같은 포즈.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2025/9/2608270/2608270-800w.jpg" alt="Supreme/Y&#x27;s By Yohji Yamamoto FW25"><figcaption class="cap"><p class="meta">2 / 5 · 2025.09 발행 · 출처 <a href="https://www.instagram.com/p/DOVoQHiAHrD/?img_index=1" target="_blank" rel="noopener noreferrer">Supreme</a> · <a href="https://models.com/work/supreme-supremeys-by-yohji-yamamoto-fw25" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Supreme/Y&#x27;s By Yohji Yamamoto FW25</h2><p>작가 포인트 · 벽돌 벽 앞 가죽 재킷 인물을 필름 색감으로 담은 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2025/3/2466645/2466645-800w.jpg" alt="Rosy Zhao for Versace S/S 25"><figcaption class="cap"><p class="meta">3 / 5 · 2025.02 발행 · 출처 <a href="https://www.instagram.com/versace/p/DGUXPCQo-zn/?img_index=1" target="_blank" rel="noopener noreferrer">Versace</a> · <a href="https://models.com/work/versace-rosy-zhao-for-versace-ss25-campaign" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Rosy Zhao for Versace S/S 25</h2><p>작가 포인트 · 노란 소파에 턱을 괴고 가방을 앞에 놓은 색 대비 구도.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2025/2/2454127/2454127-800w.jpg" alt="THEM Magazine Spring/Summer 2025"><figcaption class="cap"><p class="meta">4 / 5 · 2025.02 발행 · 출처 <a href="https://www.instagram.com/p/DGVmLZpO028/?img_index=1" target="_blank" rel="noopener noreferrer">Supreme</a> · <a href="https://models.com/work/supreme-them-magazine-springsummer-2025" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>THEM Magazine Spring/Summer 2025</h2><p>작가 포인트 · 검은 배경에 흰 퍼 재킷을 세우고 면 위에 타이틀 글자를 얹은 컷.</p></figcaption></figure>
+<figure class="card"><img src="https://i.mdel.net/i/db/2025/3/2481445/2481445-800w.jpg" alt="Along for The Ride"><figcaption class="cap"><p class="meta">5 / 5 · 2024.09 발행 · 출처 <a href="http://www.hermes.com/" target="_blank" rel="noopener noreferrer">Hermès</a> · <a href="https://models.com/work/herms-le-monde-dherms--along-for-the-ride" target="_blank" rel="noopener noreferrer">Models.com</a></p><h2>Along for The Ride</h2><p>작가 포인트 · 공사 비계 앞에 빨간 점프수트를 세운 하늘색 톤 컷.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+</script>
+</body>
+</html>
