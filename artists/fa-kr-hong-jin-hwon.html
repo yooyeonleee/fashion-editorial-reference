@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>홍진훤 Hong Jin-hwon</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{touch-action:pan-y;cursor:grab;user-select:none;position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{-webkit-user-drag:none;flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://k-artnow.com/data/content/6aa23a313f62e9.09075021__thum.jpg" alt="언다큐먼티드 모나리자, 2009/2025"><figcaption class="cap"><p class="meta">1 / 5 · 출처 <a href="https://k-artist.com/ko/Artist_Works.php?tab_num=tab1&artist_num=427&works_num=6263" target="_blank" rel="noopener noreferrer">K-ARTIST</a></p><h2>언다큐먼티드 모나리자, 2009/2025</h2></figcaption></figure>
+<figure class="card"><img src="https://k-artnow.com/data/content/6aa239bf374b87.35934216__thum.jpg" alt="굿 애프터눈, 굿 이브닝, 굿 나잇 v2.0, 2021"><figcaption class="cap"><p class="meta">2 / 5 · 2021 · 출처 <a href="https://k-artist.com/ko/Artist_Works.php?tab_num=tab1&artist_num=427&works_num=6259" target="_blank" rel="noopener noreferrer">K-ARTIST</a></p><h2>굿 애프터눈, 굿 이브닝, 굿 나잇 v2.0</h2></figcaption></figure>
+<figure class="card"><img src="https://k-artnow.com/data/content/6aa23a0cc76a14.37485855__thum.jpg" alt="멜팅 아이스크림, 2021"><figcaption class="cap"><p class="meta">3 / 5 · 2021 · 출처 <a href="https://k-artist.com/ko/Artist_Works.php?tab_num=tab1&artist_num=427&works_num=6262" target="_blank" rel="noopener noreferrer">K-ARTIST</a></p><h2>멜팅 아이스크림</h2></figcaption></figure>
+<figure class="card"><img src="https://k-artnow.com/data/content/6aa2398a5ed628.32490294__thum.jpg" alt="믿어 의심치 않았던 #01, 2019"><figcaption class="cap"><p class="meta">4 / 5 · 2019 · 출처 <a href="https://k-artist.com/ko/Artist_Works.php?tab_num=tab1&artist_num=427&works_num=6257" target="_blank" rel="noopener noreferrer">K-ARTIST</a></p><h2>믿어 의심치 않았던 #01</h2></figcaption></figure>
+<figure class="card"><img src="https://k-artnow.com/data/content/6aa239d7e1e8d8.94298135__thum.jpg" alt="승리하는 자는 중단하지 않는다 #00 챌린저 우주왕복선 폭발 사고, 케네디 우주 센터 아카이브, 2019"><figcaption class="cap"><p class="meta">5 / 5 · 2019 · 출처 <a href="https://k-artist.com/ko/Artist_Works.php?tab_num=tab1&artist_num=427&works_num=6260" target="_blank" rel="noopener noreferrer">K-ARTIST</a></p><h2>승리하는 자는 중단하지 않는다 #00 챌린저 우주왕복선 폭발 사고, 케네디 우주 센터 아카이브</h2></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+(function(){var down=false,sx=0,sy=0,sl=0,moved=false,lock=null,pid=null,lastX=0,lastT=0,v=0;
+function snap(){var w=c.clientWidth,i=Math.round(c.scrollLeft/w+(v<-0.4?0.5:v>0.4?-0.5:0));i=Math.max(0,Math.min(c.children.length-1,i));c.style.scrollSnapType='';c.style.scrollBehavior='smooth';c.style.cursor='';c.scrollTo({left:i*w,behavior:'smooth'})}
+c.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button!==0)return;down=true;moved=false;lock=null;pid=e.pointerId;sx=lastX=e.clientX;sy=e.clientY;sl=c.scrollLeft;v=0;lastT=Date.now();c.style.scrollSnapType='none';c.style.scrollBehavior='auto';c.style.cursor='grabbing'});
+window.addEventListener('pointermove',function(e){if(!down||e.pointerId!==pid)return;var dx=e.clientX-sx,dy=e.clientY-sy;
+if(lock===null){if(Math.abs(dx)<6&&Math.abs(dy)<6)return;lock=Math.abs(dx)>Math.abs(dy)?'x':'y';if(lock==='x'){try{c.setPointerCapture(pid)}catch(_){}}}
+if(lock==='y')return;moved=true;var t=Date.now();if(t>lastT){v=(e.clientX-lastX)/(t-lastT)}lastX=e.clientX;lastT=t;c.scrollLeft=sl-dx;if(e.cancelable)e.preventDefault()});
+function end(e){if(!down||(e&&e.pointerId!==pid))return;down=false;if(lock==='x')snap();else{c.style.scrollSnapType='';c.style.scrollBehavior='smooth';c.style.cursor=''}}
+window.addEventListener('pointerup',end);window.addEventListener('pointercancel',end);
+c.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
+c.addEventListener('dragstart',function(e){e.preventDefault()});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+})();
+</script>
+</body>
+</html>
