@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김재훈 Kim Jaehoon</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#fff;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#111}.stage{position:relative;width:100%;height:100%;background:#fff}.carousel{touch-action:pan-y;cursor:grab;user-select:none;position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch}.carousel::-webkit-scrollbar{display:none}.card{flex:0 0 100%;height:100%;margin:0;display:flex;flex-direction:column;background:#fff;scroll-snap-align:center;scroll-snap-stop:always}.card img{-webkit-user-drag:none;flex:1 1 0;min-height:0;width:100%;padding:0 8px 8px;object-fit:contain;display:block;background:#fff}.cap{flex:0 0 auto;padding:8px 14px 10px;background:#fff;border-top:1px solid #e5e5e5}.cap h2{margin:0 0 3px;font-size:13px;line-height:1.3;color:#111;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cap p{margin:0;font-size:11.5px;line-height:1.4;color:#444;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.cap p.meta{display:block;color:#888;font-size:11px;margin:0 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta a{color:#333;text-decoration:underline}.arrow{position:absolute;top:40%;transform:translateY(-50%);z-index:2;width:32px;height:32px;border-radius:50%;border:1px solid #ddd;background:rgba(255,255,255,.85);color:#111;font-size:18px;line-height:1;cursor:pointer}.prev{left:6px}.next{right:6px}
+</style>
+</head>
+<body>
+<div class="stage">
+<button class="arrow prev" onclick="go(-1)" aria-label="이전">‹</button>
+<button class="arrow next" onclick="go(1)" aria-label="다음">›</button>
+<div class="carousel" id="c">
+<figure class="card"><img src="https://img.vogue.co.kr/vogue/2026/10/style_6adeb49e7d5a1-1122x1400.jpg" alt="스치듯 반짝이는 보석" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">1 / 5 · 2026.11 발행 · 출처 <a href="https://www.vogue.co.kr/2026/11/06/%ec%8a%a4%ec%b9%98%eb%93%af-%eb%b0%98%ec%a7%9d%ec%9d%b4%eb%8a%94-%eb%b3%b4%ec%84%9d/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>스치듯 반짝이는 보석</h2><p>작가 포인트 · 흑백, 가죽으로 가린 입. 흑백으로 검은 가죽이 입을 가리고 목걸이만 빛나게 남겼습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://img.vogue.co.kr/vogue/2026/08/style_6a8e931548333-1400x875.jpg" alt="피닉스에서 오팔… 피아제의 색채 여행" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">2 / 5 · 2026.09 발행 · 출처 <a href="https://www.vogue.co.kr/2026/09/11/%ed%94%bc%eb%8b%89%ec%8a%a4%ec%97%90%ec%84%9c-%ec%98%a4%ed%8c%94-%ed%94%bc%ec%95%84%ec%a0%9c%ec%9d%98-%ec%83%89%ec%b1%84-%ec%97%ac%ed%96%89/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>피닉스에서 오팔… 피아제의 색채 여행</h2><p>작가 포인트 · 붉은 배경 위 보석 정물. 붉은 배경에 시계와 보석을 올려 색 대비로 시선을 모았습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://img.wkorea.com/w/2026/08/style_6a8bac2c218f4-1120x1400.jpg" alt="루이 비통과 마주한 그 소년" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">3 / 5 · 2026.08 발행 · 출처 <a href="https://www.wkorea.com/2026/08/26/%eb%a3%a8%ec%9d%b4-%eb%b9%84%ed%86%b5%ea%b3%bc-%eb%a7%88%ec%a3%bc%ed%95%9c-%ec%86%8c%eb%85%84%ec%9d%98-%eb%ac%b4%ed%91%9c%ec%a0%95/" target="_blank" rel="noopener noreferrer">W Korea</a></p><h2>루이 비통과 마주한 그 소년</h2><p>작가 포인트 · 이마에 얹은 손. 회색 벽 앞 베이지 재킷, 이마에 손을 얹은 포즈입니다.</p></figcaption></figure>
+<figure class="card"><img src="https://img.vogue.co.kr/vogue/2026/07/style_6a5da4fe83d02-1400x933.jpg" alt="오래된 차고에서 마주한 낯선 순간" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">4 / 5 · 2026.07 발행 · 출처 <a href="https://www.vogue.co.kr/2026/07/28/%ec%98%a4%eb%9e%98%eb%90%9c-%ec%b0%a8%ea%b3%a0%ec%97%90%ec%84%9c-%eb%a7%88%ec%a3%bc%ed%95%9c-%eb%82%af%ec%84%a0-%ec%88%9c%ea%b0%84/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>오래된 차고에서 마주한 낯선 순간</h2><p>작가 포인트 · 책장 앞에 누운 분홍 옷. 책장 앞 테이블 위에 분홍 옷으로 누워 소품 밀도를 높였습니다.</p></figcaption></figure>
+<figure class="card"><img src="https://img.vogue.co.kr/vogue/2025/12/style_6949640c96f7c-1120x1400.jpg" alt="리정, 오상욱, 송소희의 ‘본질’, 그 미적 가치" referrerpolicy="no-referrer"><figcaption class="cap"><p class="meta">5 / 5 · 2026.01 발행 · 출처 <a href="https://www.vogue.co.kr/2026/01/05/%eb%a6%ac%ec%a0%95-%ec%98%a4%ec%83%81%ec%9a%b1-%ec%86%a1%ec%86%8c%ed%9d%ac%ec%9d%98-%eb%b3%b8%ec%a7%88-%ea%b7%b8-%eb%af%b8%ec%a0%81-%ea%b0%80%ec%b9%98/" target="_blank" rel="noopener noreferrer">Vogue Korea</a></p><h2>리정, 오상욱, 송소희의 ‘본질’, 그 미적 가치</h2><p>작가 포인트 · 흰 배경 위 날리는 머리. 흰 배경에 붉은 크롭 톱과 바람에 날리는 머리를 잡았습니다.</p></figcaption></figure>
+</div>
+</div>
+<script>
+var c=document.getElementById('c');
+function go(d){c.scrollBy({left:d*c.clientWidth,behavior:'smooth'})}
+(function(){var down=false,sx=0,sy=0,sl=0,moved=false,lock=null,pid=null,lastX=0,lastT=0,v=0;
+function snap(){var w=c.clientWidth,i=Math.round(c.scrollLeft/w+(v<-0.4?0.5:v>0.4?-0.5:0));i=Math.max(0,Math.min(c.children.length-1,i));c.style.scrollSnapType='';c.style.scrollBehavior='smooth';c.style.cursor='';c.scrollTo({left:i*w,behavior:'smooth'})}
+c.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'&&e.button!==0)return;down=true;moved=false;lock=null;pid=e.pointerId;sx=lastX=e.clientX;sy=e.clientY;sl=c.scrollLeft;v=0;lastT=Date.now();c.style.scrollSnapType='none';c.style.scrollBehavior='auto';c.style.cursor='grabbing'});
+window.addEventListener('pointermove',function(e){if(!down||e.pointerId!==pid)return;var dx=e.clientX-sx,dy=e.clientY-sy;
+if(lock===null){if(Math.abs(dx)<6&&Math.abs(dy)<6)return;lock=Math.abs(dx)>Math.abs(dy)?'x':'y';if(lock==='x'){try{c.setPointerCapture(pid)}catch(_){}}}
+if(lock==='y')return;moved=true;var t=Date.now();if(t>lastT){v=(e.clientX-lastX)/(t-lastT)}lastX=e.clientX;lastT=t;c.scrollLeft=sl-dx;if(e.cancelable)e.preventDefault()});
+function end(e){if(!down||(e&&e.pointerId!==pid))return;down=false;if(lock==='x')snap();else{c.style.scrollSnapType='';c.style.scrollBehavior='smooth';c.style.cursor=''}}
+window.addEventListener('pointerup',end);window.addEventListener('pointercancel',end);
+c.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
+c.addEventListener('dragstart',function(e){e.preventDefault()});
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+})();
+</script>
+</body>
+</html>
